@@ -1,6 +1,6 @@
 [
 	{
-		name:"Mg92b Leg",
+		name:"Right Leg",
 		type:leg,
 		url:"https://github.com/CommonWealthRobotics/BowlerStudioExampleRobots.git", 
 		file:"defaultleg.xml",
@@ -10,6 +10,17 @@
 			batteryPeakWatt:1.28
 		}
 	},
+    {
+        name:"Left Leg",
+        type:leg,
+        url:"https://github.com/CommonWealthRobotics/BowlerStudioExampleRobots.git", 
+        file:"defaultlegLeft.xml",
+        consumes:{
+            servoChannels:3,
+            voltages:[3.7,5,6],
+            batteryPeakWatt:1.28
+        }
+    },
 	{
 		name:"Mg92b Arm",
 		type:arm,
