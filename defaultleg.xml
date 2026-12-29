@@ -28,7 +28,7 @@
 	<DHParameters>
 		<Delta>0.0</Delta>
 		<Theta>-90</Theta>
-		<Radius>40</Radius>
+		<Radius>32</Radius>
 		<Alpha>-90.0</Alpha>
 	</DHParameters>
 
