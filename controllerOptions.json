@@ -1,10 +1,25 @@
 [
 	{
 		type:"Micro:BIT ElecFreak",
+		"pluginType": "Jython",
 		imageGit:"https://github.com/CommonWealthRobotics/BowlerStudioExampleRobots.git",
 		imageFile:"microbit.png",
 		linkDeviceName:"microbit-virtual",
 		linkDeviceType:"virtual",
+		"firmwareDirectories": [
+			{
+				"name": "Controller",
+				"git": "https://github.com/madhephaestus/carl-the-hexapod.git",
+				"directory": "Firmware/Controller",
+				"scope": "SHARED"
+			},
+			{
+				"name": "Robot",
+				"git": "https://github.com/madhephaestus/carl-the-hexapod.git",
+				"directory": "Firmware/Robot",
+				"scope": "CONTROLLER"
+			}
+		],
 		vitaminType:["microbit"],
 		vitaminSize:["elecfreak"],
 		vitaminPose:[ {
